@@ -1,0 +1,20 @@
+{
+  "name": "cleanlab_tlm",
+  "package": "cleanlab-tlm",
+  "version": "1.0.0",
+  "title": "مكتبة cleanlab_tlm — مكتبة cleanlab_tlm للغة APL للغة APL",
+  "description": "مكتبة cleanlab_tlm للغة APL. كلمات عربية للغة APL تلف حزمة cleanlab_tlm.",
+  "entry": "cleanlab_tlm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cleanlab-tlm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cleanlab_tlm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cleanlab_tlm"
+}
